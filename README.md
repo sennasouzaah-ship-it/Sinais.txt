@@ -1,0 +1,2 @@
+# Sinais.txt
+COMPRA | WINM25 | 09:35 VENDA  | WINM25 | 09:41 COMPRA | WDO M25 | 10:12
